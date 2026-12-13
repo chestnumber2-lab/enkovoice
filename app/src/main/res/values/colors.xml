@@ -1,0 +1,6 @@
+<resources>
+    <color name="mic_button">#1E5BB8</color>
+    <color name="card_target">#DCE6F8</color>
+    <color name="card_target_text">#0B1F44</color>
+    <color name="card_target_hint">#5A6B8C</color>
+</resources>
